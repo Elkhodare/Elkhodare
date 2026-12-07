@@ -14,8 +14,6 @@ I turn ideas into working products: websites, web systems and small tools.
 ## 🚀 Featured Projects
 
 - **[QR Attendance System](https://github.com/Elkhodare/qr-attendance-system)**: student attendance with a rotating QR code, built with Node.js
-- **[Project 2 name](link)**: one-line description
-- **[Project 3 name](link)**: one-line description
 
 ## 🌱 Currently
 
